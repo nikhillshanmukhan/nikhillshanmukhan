@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @nikhillshanmukhan
-- 👀 I’m interested in ...coding and trading
-- 🌱 I’m currently learning ...Msc Fintech at University of Liverpool
+👋 Hi, I’m @nikhillshanmukhan
+👀 I’m passionate about ...web development, coding, and navigating the dynamic world of financial markets!
+🌱 I recently completed ...my MSc in Financial Technology at the University of Liverpool, complementing my BTech in Computer Science and Engineering.
 
 
 <!---
